@@ -6,8 +6,8 @@
 
 | 项目 | 填写内容 |
 | --- | --- |
-| 站点 / 控制台 | `https://platform.spaceavid.com` |
-| CC Switch 的 API 基础地址 | `https://platform.spaceavid.com/v1` |
+| 站点 / 控制台 | `https://platform.spaceavid.com:50443` |
+| CC Switch 的 API 基础地址 | `https://platform.spaceavid.com:50443/v1` |
 | API Key | 在控制台“令牌 / API Keys”中创建的**个人令牌** |
 | 模型名 | 以控制台“模型广场”或令牌可见模型为准 |
 
@@ -15,7 +15,7 @@
 
 ## 1. 获取自己的 API Key
 
-1. 打开 [V-Token 控制台](https://platform.spaceavid.com)，注册或登录账号。
+1. 打开 [V-Token 控制台](https://platform.spaceavid.com:50443)，注册或登录账号。
 2. 进入“控制台”，找到“令牌 / API Keys”。
 3. 新建一个令牌。建议名称能反映用途，例如 `cc-switch-个人电脑`。
 4. 设置适当的额度、过期时间和模型权限，然后复制令牌。
@@ -30,7 +30,7 @@
 1. 先安装并启动 CC Switch。
 2. 在本站控制台打开目标令牌的配置链接，选择 **CC Switch**。
 3. 浏览器询问是否打开 CC Switch 时，确认打开。
-4. CC Switch 会显示待导入的供应商配置。核对名称、域名是 `platform.spaceavid.com`，再确认导入。
+4. CC Switch 会显示待导入的供应商配置。核对名称、域名是 `platform.spaceavid.com:50443`，再确认导入。
 5. 在 CC Switch 中启用刚导入的供应商，并在目标应用中进行一次简单对话测试。
 
 配置链接只适用于生成它的那一个令牌；不要转发、粘贴到公开聊天记录或提交到 Git 仓库。若误发，请立即到控制台删除该令牌并重新生成。
@@ -44,7 +44,7 @@ CC Switch 的官方文档将供应商分为“应用专属供应商”和“统�
 CC Switch：当前 V-Token 配置页（已打码）
 <img width="902" height="631" alt="cc-switch-vtoken-edit-redacted" src="https://github.com/user-attachments/assets/0c4136db-991e-4621-af52-b9b90045219f" />
 
-图 1：CC Switch 的 V-Token 配置页示例，官网链接与 API Key 已做马赛克。截图来自本机部署环境；团队成员配置时，请将截图中的本机请求地址替换为 `https://platform.spaceavid.com/v1`。
+图 1：CC Switch 的 V-Token 配置页示例，官网链接与 API Key 已做马赛克。截图来自本机部署环境；团队成员配置时，请将截图中的本机请求地址替换为 `https://platform.spaceavid.com:50443/v1`。
 
 ### 3.1 通用步骤
 
@@ -62,7 +62,7 @@ CC Switch：当前 V-Token 配置页（已打码）
 | --- | --- |
 | 名称 | `V-Token`（可自定义） |
 | API Key | 你的本站个人令牌 |
-| Base URL | `https://platform.spaceavid.com/v1` |
+| Base URL | `https://platform.spaceavid.com:50443/v1` |
 | Model | 例如控制台显示的可用模型 ID |
 | Wire API | `responses` |
 | Requires OpenAI Auth | 开启 |
@@ -78,7 +78,7 @@ disable_response_storage = true
 
 [model_providers.v_token]
 name = "V-Token"
-base_url = "https://platform.spaceavid.com/v1"
+base_url = "https://platform.spaceavid.com:50443/v1"
 wire_api = "responses"
 requires_openai_auth = true
 ```
@@ -97,7 +97,7 @@ requires_openai_auth = true
 ### 3.3 Claude Code / Claude Desktop 配置
 
 1. 在 CC Switch 切换至 Claude Code 或 Claude Desktop，新增自定义供应商。
-2. 填入你的本站 API Key 和站点地址。默认基础地址填写 `https://platform.spaceavid.com`；CC Switch 会按所选 API 格式追加 API 路径。
+2. 填入你的本站 API Key 和站点地址。默认基础地址填写 `https://platform.spaceavid.com:50443`；CC Switch 会按所选 API 格式追加 API 路径。
 3. 在“高级选项”选择与所用模型相符的 API 格式：
    - 供应商提供 Anthropic Messages 接口时，选择 **Anthropic Messages**；
    - 仅提供 OpenAI Chat 接口时，选择 **OpenAI Chat Completions**；
@@ -113,7 +113,7 @@ requires_openai_auth = true
 | 现象 | 优先检查 |
 | --- | --- |
 | `401` / `403` | 令牌是否复制完整、是否过期、是否被禁用；不要使用账号密码替代 API Key。 |
-| `404` / `405` | Codex 的 Base URL 是否为 `https://platform.spaceavid.com/v1`；不要重复写成 `/v1/v1`。 |
+| `404` / `405` | Codex 的 Base URL 是否为 `https://platform.spaceavid.com:50443/v1`；不要重复写成 `/v1/v1`。 |
 | 获取模型失败 | 先在控制台确认令牌能看到模型；然后检查 Base URL 和网络。 |
 | Claude 请求格式错误 | 在 CC Switch 高级选项切换正确的 API 格式，并确认代理 / 应用接管已启用。 |
 | 已保存但应用未生效 | 在 CC Switch 启用供应商；使用统一供应商时执行“保存并同步”。 |
@@ -128,6 +128,6 @@ requires_openai_auth = true
 
 ## 相关入口
 
-- [V-Token 控制台](https://platform.spaceavid.com)
+- [V-Token 控制台](https://platform.spaceavid.com:50443)
 - [CC Switch 下载页](https://ccswitch.io/zh/download)
 - [CC Switch 供应商管理文档](https://ccswitch.io/zh/docs?section=providers)
