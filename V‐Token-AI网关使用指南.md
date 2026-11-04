@@ -37,8 +37,9 @@
 
 CC Switch 的官方文档将供应商分为“应用专属供应商”和“统一供应商”。只给一个应用使用时选前者；希望 Claude Code、Codex、Gemini 共用同一令牌时选后者。
 
-CC Switch：当前 V-Token 配置页（已打码）
-<img width="902" height="631" alt="cc-switch-vtoken-edit-redacted" src="https://github.com/user-attachments/assets/0c4136db-991e-4621-af52-b9b90045219f" />
+CC Switch：当前 V-Token 配置页
+<img width="1123" height="741" alt="image" src="https://github.com/user-attachments/assets/6927ab4a-deec-43a3-8e4a-689c905c94ba" />
+
 
 图 1：CC Switch 的 V-Token 配置页示例，官网链接与 API Key 已做马赛克。截图来自本机部署环境；团队成员配置时，请将截图中的本机请求地址替换为 `https://platform.spaceavid.com:50443/v1`。
 
