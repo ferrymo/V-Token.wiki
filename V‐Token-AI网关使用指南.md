@@ -38,7 +38,7 @@
 
 如果浏览器没有唤起 CC Switch，请使用下一节的手动配置。多数情况下是 CC Switch 未安装、未启动，或系统未关联 `ccswitch://` 协议。
 
-## 3. CC Switch 手动配置
+## 3. CC Switch 手动配置（和上面一键导入二选一）
 
 CC Switch 的官方文档将供应商分为“应用专属供应商”和“统一供应商”。只给一个应用使用时选前者；希望 Claude Code、Codex、Gemini 共用同一令牌时选后者。
 
