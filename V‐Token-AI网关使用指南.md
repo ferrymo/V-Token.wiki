@@ -11,7 +11,7 @@
 
 **自己个人梯子需要设置站点后缀域名（spaceavid.com）不走代理直接国内直连：**
 <img width="800" height="550" alt="image" src="https://github.com/user-attachments/assets/fe4fe753-14dc-4a3e-a194-2ed3db73fb37" />
-<img width="800" height="550" alt="企业微信截图_17937704883504" src="https://github.com/user-attachments/assets/320740c4-6114-4950-a5a8-49b5693e1f70" />
+<img width="800" height="550" alt="image" src="https://github.com/user-attachments/assets/320740c4-6114-4950-a5a8-49b5693e1f70" />
 
 
 ## 1. 获取自己的 API Key
@@ -43,8 +43,7 @@
 CC Switch 的官方文档将供应商分为“应用专属供应商”和“统一供应商”。只给一个应用使用时选前者；希望 Claude Code、Codex、Gemini 共用同一令牌时选后者。
 
 CC Switch：当前 V-Token 配置页
-<img width="1123" height="741" alt="image" src="https://github.com/user-attachments/assets/6927ab4a-deec-43a3-8e4a-689c905c94ba" />
-
+<img width="800" height="550" alt="image" src="https://github.com/user-attachments/assets/6927ab4a-deec-43a3-8e4a-689c905c94ba" />
 
 图 1：CC Switch 的 V-Token 配置页示例，官网链接与 API Key 已做马赛克。截图来自本机部署环境；团队成员配置时，请将截图中的本机请求地址替换为 `https://platform.spaceavid.com:50443/v1`。
 
