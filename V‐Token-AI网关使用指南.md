@@ -10,7 +10,7 @@
 不要把 API Key、配置链接、导出的 CC Switch 数据库备份或截图中的完整地址发给他人。配置链接可能包含可直接使用的令牌；将它视作密码。
 
 **自己个人梯子需要设置站点后缀域名（spaceavid.com）不走代理直接国内直连：**
-<img width="800" height="500" alt="企业微信截图_17937705247370" src="https://github.com/user-attachments/assets/bf63afda-05d5-467c-988a-78e5db0d6990" />
+<img width="800" height="550" alt="image" src="https://github.com/user-attachments/assets/fe4fe753-14dc-4a3e-a194-2ed3db73fb37" />
 <img width="800" height="550" alt="企业微信截图_17937704883504" src="https://github.com/user-attachments/assets/320740c4-6114-4950-a5a8-49b5693e1f70" />
 
 
